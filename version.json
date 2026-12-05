@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
+  "versionCode": 16,
   "versionName": "2.0",
   "web": "2.0",
   "apkUrl": "https://github.com/Hossam091/seega/releases/download/v1.3/ALPHA.apk",
-  "notes": "TABLE ALPHA 2.0: موسيقى ومؤثرات صوتية حقيقية، حركة للنقل، ثعابين وسلالم بشكل جديد، ولوجو اللعبة."
+  "notes": "TABLE ALPHA 2.0: إعدادات شخصية بصورة بتتغير مرة في الأسبوع، تحكم في الصوت (مؤثرات وموسيقى)، ودخول الضيف محفوظ."
 }
