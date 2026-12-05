@@ -1,8 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "1.9.4",
-  "web": "1.9.4",
+  "versionCode": 15,
+  "versionName": "2.0",
+  "web": "2.0",
   "apkUrl": "https://github.com/Hossam091/seega/releases/download/v1.3/ALPHA.apk",
-  "notes": "TABLE ALPHA 1.9.4: الاسم الجديد، أيقونة جديدة، شاشة دخول (ضيف شغال)، والموسيقى بتقف لما تسيب اللعبة.",
-  "published": "2026-12-05"
+  "notes": "TABLE ALPHA 2.0: موسيقى ومؤثرات صوتية حقيقية، حركة للنقل، ثعابين وسلالم بشكل جديد، ولوجو اللعبة."
 }
