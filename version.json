@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "1.9.2",
-  "web": "1.9.1",
+  "versionCode": 14,
+  "versionName": "1.9.4",
+  "web": "1.9.4",
   "apkUrl": "https://github.com/Hossam091/seega/releases/download/v1.3/ALPHA.apk",
-  "notes": "اللعبة بقت تعرف لو فيه نسخة أحدث وتقولك تنزّلها أو تكمّل باللي معاك.",
+  "notes": "TABLE ALPHA 1.9.4: الاسم الجديد، أيقونة جديدة، شاشة دخول (ضيف شغال)، والموسيقى بتقف لما تسيب اللعبة.",
   "published": "2026-12-05"
 }
